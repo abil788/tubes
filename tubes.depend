@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1796796999 source:c:\users\abiel\desktop\tugaspenyelesaian\tubes\mll.cpp
+	"MLL.h"
+
+1796796986 c:\users\abiel\desktop\tugaspenyelesaian\tubes\mll.h
+	<iostream>
+	<string>
+
+1796797036 source:c:\users\abiel\desktop\tugaspenyelesaian\tubes\main.cpp
+	"MLL.h"
+
